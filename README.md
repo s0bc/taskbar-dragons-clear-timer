@@ -16,6 +16,8 @@ An unofficial, free Windows tool that times your TASK BAR & DRAGONS clears by wa
 2. ゲームを開いてから `TaskBarDragonsClearTimer.exe` を開きます。
 3. 右下の「計測開始」か F8 キーを押して、いつもどおり周回します。
 
+すでに使っている方は、[更新のしかた](#更新のしかた)を見てください。
+
 Windows 10（1903以降）と Windows 11 が対象です（動作を確かめたのは Windows 11 です）。インストールは要りません。消すときはフォルダごと消してください。
 
 ## 安全性について
@@ -78,9 +80,37 @@ Windows 10（1903以降）と Windows 11 が対象です（動作を確かめた
 
 </details>
 
-## 1.0.0から更新するとき
+## 更新のしかた
 
-設定の「新しい版を選ぶ」で、ダウンロードした新しいzipを選びます。記録・設定・動画は残ります。
+すでに使っている方は、ツールの中から新しい版に入れ替えられます。記録・設定・動画・編成画像はそのまま残ります。自動では更新されません。
+
+1. [最新版](../../releases/latest)を開き、**Assets** の `TaskBarDragonsClearTimer-1.1.0.zip` をダウンロードします。展開は要りません。
+2. 今使っているツールを開きます。計測中なら「計測終了」を押して止めます。
+3. 上の「設定」を開き（画像の1）、下へスクロールして「更新」の「新しい版を選ぶ」を押します（画像の2）。
+4. ダウンロードしたzipを選んで「開く」を押します。zipをツールの窓に落としても同じです。
+5. 「1.1.0に更新して、開き直します。」と出たら「OK」を押します。
+6. ツールが自動で開き直し、「1.1.0に更新しました。」と出たら完了です。今の版の番号は、「新しい版を選ぶ」の右で確かめられます。
+
+![設定を開き、「新しい版を選ぶ」を押す](images/update_ja.png)
+
+### うまくいかないとき
+
+| 表示や状態 | すること |
+|---|---|
+| 「今の版と同じか、古い版です。」 | すでに新しい版です。zipの番号も確かめてください。 |
+| 「このツールのファイルではありません。」 | 「Source code」を選んでいないか確かめ、`TaskBarDragonsClearTimer-` で始まるzipを選びます。 |
+| 「保存できませんでした。」 | 書き込めない場所に置いている可能性があります。下の手作業で入れ替えます。 |
+
+### 手作業で入れ替えるとき
+
+1. ツールを閉じます。
+2. 新しいzipを展開します。
+3. 中の `TaskBarDragonsClearTimer.exe` を、今使っているフォルダに上書きします。`records.csv`（記録）と `settings.txt`（設定）は消さないでください。
+4. 上書きした `TaskBarDragonsClearTimer.exe` を開きます。
+
+### 前の版に戻すとき
+
+前の版は、ツールの中から更新したときだけ `old` フォルダに残ります。ツールを閉じて `old` の中のexeを元のフォルダに移し、名前を `TaskBarDragonsClearTimer.exe` に変えて上書きしてください。`old` の中で直接開くと、記録は表示されません。
 
 ## 使う前に読んでください
 
@@ -159,6 +189,8 @@ This tool watches the game on your screen and times every run for you. It's free
 2. Open the game, then open `TaskBarDragonsClearTimer.exe`.
 3. Click **Start** at the bottom right, or press F8, and play as usual.
 
+Already using it? See [How to update](#how-to-update).
+
 Made for Windows 10 (1903 or later) and Windows 11, though I've only tested it on Windows 11. There's nothing to install. To remove it, delete the folder.
 
 ### Is it safe?
@@ -221,9 +253,37 @@ You can switch timing, recording and the replay buffer from the compact view. F8
 
 </details>
 
-### Updating from 1.0.0
+### How to update
 
-Use **Choose new version** in Settings and pick the new zip. Your runs, settings and videos are kept.
+If you already have the tool, you can switch to the new version from inside it. Your runs, settings, videos and team images are kept. It doesn't update by itself.
+
+1. Open the [latest release](../../releases/latest) and download `TaskBarDragonsClearTimer-1.1.0.zip` under **Assets**. You don't need to unzip it.
+2. Open the tool you're using now. If it's timing, stop it first.
+3. Open **Settings** (1 in the picture), scroll down to **Update**, and click **Choose new version** (2).
+4. Pick the zip you downloaded and click **Open**. Dropping the zip on the tool's window works too.
+5. When you see "Update to 1.1.0 and reopen.", click **OK**.
+6. The tool reopens by itself. You're done when it says "Updated to 1.1.0." The version number is shown next to **Choose new version**.
+
+![Open Settings, then click Choose new version](images/update_en.png)
+
+#### If it doesn't work
+
+| What you see | What to do |
+|---|---|
+| "It is the same version or older." | You already have the new version. Check the number on the zip too. |
+| "This is not a file of this tool." | Make sure you didn't pick "Source code". Choose the zip that starts with `TaskBarDragonsClearTimer-`. |
+| "Could not save." | The tool may be in a folder it can't write to. Replace it by hand, as below. |
+
+#### Replacing it by hand
+
+1. Close the tool.
+2. Unzip the new version.
+3. Copy its `TaskBarDragonsClearTimer.exe` over the one in your current folder. Don't delete `records.csv` (your runs) or `settings.txt`.
+4. Open the `TaskBarDragonsClearTimer.exe` you just copied.
+
+#### Going back to the previous version
+
+The previous version is kept in the `old` folder, but only if you updated from inside the tool. Close the tool, move the exe from `old` back to the main folder, and rename it to `TaskBarDragonsClearTimer.exe`, replacing the current one. If you open it inside `old`, your runs won't show up.
 
 ### Please read before using it
 
