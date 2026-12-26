@@ -1,0 +1,201 @@
+# Clear Timer for TASK BAR & DRAGONS
+
+「タスクバー＆ドラゴンズ」のクリアタイムを、画面を見て自動で測るWindows用ツールです。無料・非公式です。
+
+An unofficial, free Windows tool that times your TASK BAR & DRAGONS clears by watching the screen. **[English below](#english)**
+
+![タイムの画面](images/time_ja.png)
+
+*画面の数字は見本です。*
+
+## ダウンロード
+
+**[最新版をダウンロード](../../releases/latest)** を開き、**Assets** の `TaskBarDragonsClearTimer-1.0.0.zip` を選んでください。「Source code」のほうにツールは入っていません。
+
+1. zipを展開して、フォルダごと好きな場所に置きます。
+2. ゲームを開いてから `TaskBarDragonsClearTimer.exe` を開きます。
+3. 右下の「計測開始」か F8 キーを押して、いつもどおり周回します。
+
+Windows 10（1903以降）と Windows 11 が対象です（動作を確かめたのは Windows 11 です）。インストールは要りません。消すときはフォルダごと消してください。
+
+## 安全性について
+
+**このツールに、ウイルスやマルウェアは含まれていません。** 広告、利用状況の収集、個人情報の送信もありません。
+
+- 公開前に Windows Defender で検査し、脅威は見つかりませんでした。
+- インターネットには接続しません。
+- 管理者権限は求めません。
+- ソースコードは公開していません。
+
+### 「WindowsによってPCが保護されました」と出たとき
+
+個人制作のツールで電子署名を付けていないため、この表示や、ウイルス対策ソフトの警告が出ることがあります。無理に開かず、次の方法でファイルを確かめてから、使うかどうかを決めてください。
+
+1. このページの Releases から取ったファイルか確かめます。ほかの場所で配られているファイルの安全は保証できません。
+2. PowerShellで次を実行し、[リリースの説明](../../releases/latest)にあるSHA-256と同じか見比べます。大文字と小文字の違いは関係ありません。
+
+   ```powershell
+   Get-FileHash .\TaskBarDragonsClearTimer-1.0.0.zip
+   ```
+3. 気になる方は、[VirusTotal](https://www.virustotal.com/) などでも検査してください。
+
+## できること
+
+- 1周ごとのクリアタイムを自動で記録（最速・平均・最速との差）
+- 1時間あたりの周回数・EXP・ゴールド・卵・宝箱を集計
+- DLC（バトルスピードアップ）のあり・なし、ハード・ノーマルを見分けて記録
+- 編成を1枚の画像にまとめる
+- 戦闘画面だけを1戦ごとに録画（音なし）
+- F8（計測）と F9（録画）は、ゲーム中でもほかのアプリを使っていても効きます。キーは変更できます
+- 日本語・英語、ダーク・ライト
+
+![統計の画面](images/stats_ja.png)
+
+## 使う前に読んでください
+
+### AIで作っています
+
+プログラム、画面、説明文は、AI（Anthropic社のClaude）で作りました。企画・指示・動作の確認は制作者がしています。
+
+### このツールがすること・しないこと
+
+- すること: ゲーム画面の撮影、装備の値を読むときのカーソル位置の確認、自分のフォルダへの保存（書き込めない場所に置いたときは「ドキュメント」に保存）
+- しないこと: ゲームの操作、ゲームのメモリやファイルの読み書き、インターネットへの接続
+
+### タイムの精度
+
+- 画面のコマから決めるため、誤差は0になりません。60FPSで約±0.01〜0.03秒です。1周ごとの誤差は統計の「1周ずつの記録」に出ます。
+- 自信のない周には「要確認」が付き、最速と平均に入りません。
+- DLCあり・なしの換算は、1.25倍で計算した値です。
+- 開いてすぐの1周目は、記録できないか「要確認」になることがあります。ゲームの表示を0.75倍にすると「要確認」が増えます。
+- 戦闘中にゲームの窓を動かすと、その周は記録されません。
+- ゲームの速さが普段と違う周は記録しません。ただし、すべての不正を見抜けるわけではありません。
+
+### 集計の限界
+
+- EXPとゴールドは結果画面から読みます。同じステージで1回は結果を最後まで出してください。
+- 卵と宝箱は、ほかの物に隠れると数え漏らすことがあります。
+
+### 確認した環境
+
+Windows 11 と日本語表示のゲームで確かめました。ほかの環境や言語では、ステージ名や装備の値を正しく読めないことがあります。
+
+### 規約と責任
+
+- 運営会社の許可や承認を受けたツールではありません。使えるかどうかの最終的な判断は運営会社にあります。心配な方は使用を控えてください。
+- 動画と編成画像にはゲームの画面が入ります。公開するときは、ゲームの規約に従ってください。
+- 無保証です。使って起きた損害の責任は負えません。
+- 紹介するときは、ファイルを配り直さず、このページのリンクを使ってください。
+
+## 不具合の報告
+
+[Issues](../../issues) に、Windowsの版、ゲームの表示の大きさ、起きたことを書いてください。スクリーンショットに個人情報が写っていないか、確かめてから載せてください。
+
+## 権利
+
+ゲームの画像・名称などの権利は GungHo Online Entertainment, Inc. に帰属します。© GungHo Online Entertainment, Inc.
+
+このツールは同社とは関係のない個人制作です。zipにゲームの画像や音は入っていません。運営会社から求められたときは公開をやめます。
+
+文字の一部に RocknRoll One（The RocknRoll Project Authors、SIL Open Font License 1.1）を使っています。
+
+---
+
+## English
+
+This tool watches the game on your screen and times every run for you. It's free and unofficial.
+
+![Time screen](images/time_en.png)
+
+*The numbers shown are sample data.*
+
+### Download
+
+**[Get the latest version](../../releases/latest)** and pick `TaskBarDragonsClearTimer-1.0.0.zip` under **Assets**. The "Source code" files don't contain the tool.
+
+1. Unzip it and put the folder anywhere you like.
+2. Open the game, then open `TaskBarDragonsClearTimer.exe`.
+3. Click **Start** at the bottom right, or press F8, and play as usual.
+
+Made for Windows 10 (1903 or later) and Windows 11, though I've only tested it on Windows 11. There's nothing to install. To remove it, delete the folder.
+
+### Is it safe?
+
+**This tool contains no viruses or malware.** It also has no ads, no tracking, and never sends your personal information anywhere.
+
+- It was scanned with Windows Defender before release, with no threats found.
+- It never connects to the internet.
+- It doesn't ask for administrator rights.
+- The source code isn't public.
+
+#### If you see "Windows protected your PC"
+
+This is a hobby project and the file isn't code-signed, so Windows or your antivirus may show a warning. Don't force it open. Check the file first, then decide whether to run it.
+
+1. Make sure you downloaded it from Releases on this page. I can't vouch for copies shared anywhere else.
+2. Run this in PowerShell and compare the result with the SHA-256 in the [release notes](../../releases/latest). Upper and lower case don't matter.
+
+   ```powershell
+   Get-FileHash .\TaskBarDragonsClearTimer-1.0.0.zip
+   ```
+3. If you'd like to be extra sure, scan it with a service such as [VirusTotal](https://www.virustotal.com/).
+
+### What it does
+
+- Times every run automatically and shows your best, your average, and how far off your best you were
+- Works out runs, EXP, gold, eggs and chests per hour
+- Tells apart runs with and without the Battle Speed Up DLC, and Hard from Normal
+- Puts your whole team into a single image
+- Records just the battle, one silent clip per run
+- F8 (timing) and F9 (recording) work in the game and in any other app, and you can change both keys
+- English and Japanese, dark and light
+
+![Stats screen](images/stats_en.png)
+
+### Please read before using it
+
+#### Made with AI
+
+The code, the design and the text were all made with AI (Claude by Anthropic). I came up with the idea, directed the work and tested it in the game.
+
+#### What it does and doesn't touch
+
+- It does: capture the game window, check where your cursor is when reading gear stats, and save files in its own folder (or in Documents if it can't write there)
+- It doesn't: control the game, read or change the game's memory or files, or connect to the internet
+
+#### How accurate it is
+
+- Times come from video frames, so they can't be perfect. At 60 FPS, expect about ±0.01 to 0.03 seconds. The margin for each run is listed under Stats > Every run.
+- Runs it isn't sure about are marked "Check" and left out of your best and average.
+- The with-DLC and without-DLC times are converted using a 1.25x speed difference.
+- The first run after you open it may be missed or marked "Check". You'll also see "Check" more often with the game at 0.75x size.
+- If you move the game window mid-battle, that run won't be recorded.
+- It skips runs where the game isn't running at its normal speed, but it can't catch every kind of cheating.
+
+#### Limits on the stats
+
+- EXP and gold are read from the results screen, so let the results play out at least once per stage.
+- Eggs and chests can be missed if something is covering them.
+
+#### Tested on
+
+Windows 11, with the game in Japanese. On other setups or languages, it may misread stage names or gear stats.
+
+#### Rules and responsibility
+
+- This tool isn't approved or endorsed by the game's publisher, and whether it's allowed is ultimately their call. If you're unsure, please don't use it.
+- Clips and team images contain game footage, so follow the game's terms if you share them.
+- It comes with no warranty. I'm not responsible for any damage from using it.
+- If you want to share it, please link to this page instead of re-uploading the file.
+
+### Reporting a problem
+
+Open an [issue](../../issues) with your Windows version, the display size you use in the game, and what happened. Check your screenshots for personal information before posting them.
+
+### Credits
+
+All game images and names belong to GungHo Online Entertainment, Inc. © GungHo Online Entertainment, Inc.
+
+This is a fan project with no connection to the company. The zip contains no game images or sounds. I'll take it down if the publisher asks.
+
+Some text uses the font RocknRoll One (The RocknRoll Project Authors, SIL Open Font License 1.1).
