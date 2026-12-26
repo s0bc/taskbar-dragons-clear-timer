@@ -4,13 +4,13 @@
 
 An unofficial, free Windows tool that times your TASK BAR & DRAGONS clears by watching the screen. **[English below](#english)**
 
-![タイムの画面](images/time_ja.png)
+![クリアタイムを自動で記録](images/top_ja.png)
 
-*画面の数字は見本です。*
+*画像の数字と編成は見本です。*
 
 ## ダウンロード
 
-**[最新版をダウンロード](../../releases/latest)** を開き、**Assets** の `TaskBarDragonsClearTimer-1.0.0.zip` を選んでください。「Source code」のほうにツールは入っていません。
+**[最新版をダウンロード](../../releases/latest)** を開き、**Assets** の `TaskBarDragonsClearTimer-1.1.0.zip` を選んでください。「Source code」のほうにツールは入っていません。
 
 1. zipを展開して、フォルダごと好きな場所に置きます。
 2. ゲームを開いてから `TaskBarDragonsClearTimer.exe` を開きます。
@@ -35,21 +35,52 @@ Windows 10（1903以降）と Windows 11 が対象です（動作を確かめた
 2. PowerShellで次を実行し、[リリースの説明](../../releases/latest)にあるSHA-256と同じか見比べます。大文字と小文字の違いは関係ありません。
 
    ```powershell
-   Get-FileHash .\TaskBarDragonsClearTimer-1.0.0.zip
+   Get-FileHash .\TaskBarDragonsClearTimer-1.1.0.zip
    ```
 3. 気になる方は、[VirusTotal](https://www.virustotal.com/) などでも検査してください。
 
 ## できること
 
-- 1周ごとのクリアタイムを自動で記録（最速・平均・最速との差）
-- 1時間あたりの周回数・EXP・ゴールド・卵・宝箱を集計
-- DLC（バトルスピードアップ）のあり・なし、ハード・ノーマルを見分けて記録
-- 編成を1枚の画像にまとめる
-- 戦闘画面だけを1戦ごとに録画（音なし）
-- F8（計測）と F9（録画）は、ゲーム中でもほかのアプリを使っていても効きます。キーは変更できます
-- 日本語・英語、ダーク・ライト
+### タイムの記録
+
+1周ごとのクリアタイムを自動で記録し、最速・平均・最速との差を出します。DLC（バトルスピードアップ）のあり・なし、ハード・ノーマルも見分けます。記録はツールを閉じても残ります。
+
+![タイムの画面](images/time_ja.png)
+
+### 編成画像
+
+ゲームでモンスターの詳細を順に開くと、編成と装備の値が1枚の画像にまとまります。装備の値は、スロットにカーソルを合わせると読み取ります。
+
+![編成画像の見本](images/team.png)
+
+### 統計
+
+1時間あたりの周回数・EXP・ゴールド・卵・宝箱を集計します。リスタートした周も数えます。
 
 ![統計の画面](images/stats_ja.png)
+
+### 録画とリプレイバッファ
+
+戦闘画面だけを、1戦ごとにMP4で保存します。リプレイバッファをオンにすると、最速を更新した周だけが残ります。画質は480pから1440pまで選べ、ゲームの音だけを入れるか、音なしにできます。
+
+![録画の画面](images/record_ja.png)
+
+### 小さい表示とキー
+
+小さい表示のままでも、計測・録画・リプレイバッファを切り替えられます。F8（計測）と F9（録画）は、ゲーム中でもほかのアプリを使っていても効きます。
+
+<img src="images/mini_ja.png" alt="小さい表示" width="440">
+
+<details>
+<summary>設定の画面を見る</summary>
+
+![設定の画面](images/settings_ja.png)
+
+</details>
+
+## 1.0.0から更新するとき
+
+設定の「新しい版を選ぶ」で、ダウンロードした新しいzipを選びます。記録・設定・動画は残ります。
 
 ## 使う前に読んでください
 
@@ -57,10 +88,22 @@ Windows 10（1903以降）と Windows 11 が対象です（動作を確かめた
 
 プログラム、画面、説明文は、AI（Anthropic社のClaude）で作りました。企画・指示・動作の確認は制作者がしています。
 
-### このツールがすること・しないこと
+### ゲームへの影響と利用規約
 
-- すること: ゲーム画面の撮影、装備の値を読むときのカーソル位置の確認、自分のフォルダへの保存（書き込めない場所に置いたときは「ドキュメント」に保存）
-- しないこと: ゲームの操作、ゲームのメモリやファイルの読み書き、インターネットへの接続
+このツールは、画面に映っているものを撮影して測るだけです。
+
+| すること | しないこと |
+|---|---|
+| ゲーム画面の撮影 | ゲームのメモリの読み取り（メモリキャプチャ） |
+| カーソル位置と右クリックの確認（編成を取り込むとき） | ゲームのファイルの読み書き、改造 |
+| ゲームの音の録音（音ありで録画するとき） | ゲームの自動操作 |
+| 自分のフォルダへの保存（書き込めない場所では「ドキュメント」） | 通信の読み取り、インターネットへの接続 |
+
+ゲームを改造したり、有利に進めたりする機能はありません。そのため、利用規約で禁止されているチートや自動化のツールには当たらないと考えています。
+
+ただし、これは制作者の見解です。運営会社に確認したものではなく、許可や承認も受けていません。使えるかどうかの最終的な判断は運営会社にあります。心配な方は使用を控えてください。
+
+読み間違いを減らすため、装備とモンスターの名前・装備の値の範囲・ステージごとのEXPとゴールドの一覧を、ツールに入れています。
 
 ### タイムの精度
 
@@ -68,21 +111,20 @@ Windows 10（1903以降）と Windows 11 が対象です（動作を確かめた
 - 自信のない周には「要確認」が付き、最速と平均に入りません。
 - DLCあり・なしの換算は、1.25倍で計算した値です。
 - 開いてすぐの1周目は、記録できないか「要確認」になることがあります。ゲームの表示を0.75倍にすると「要確認」が増えます。
-- 戦闘中にゲームの窓を動かすと、その周は記録されません。
+- 戦闘中にバトル画面を動かしても測り続けます。決着の直前に動かした周と、途中で大きさを変えた周は「要確認」になります。
 - ゲームの速さが普段と違う周は記録しません。ただし、すべての不正を見抜けるわけではありません。
 
 ### 集計の限界
 
-- EXPとゴールドは結果画面から読みます。同じステージで1回は結果を最後まで出してください。
+- リスタートした周のEXPとゴールドは、同じステージで読んだ結果か、ステージごとの値と装備の上乗せから計算します。装備を変えたら、一度は結果を最後まで出してください。
 - 卵と宝箱は、ほかの物に隠れると数え漏らすことがあります。
 
 ### 確認した環境
 
 Windows 11 と日本語表示のゲームで確かめました。ほかの環境や言語では、ステージ名や装備の値を正しく読めないことがあります。
 
-### 規約と責任
+### 責任と共有
 
-- 運営会社の許可や承認を受けたツールではありません。使えるかどうかの最終的な判断は運営会社にあります。心配な方は使用を控えてください。
 - 動画と編成画像にはゲームの画面が入ります。公開するときは、ゲームの規約に従ってください。
 - 無保証です。使って起きた損害の責任は負えません。
 - 紹介するときは、ファイルを配り直さず、このページのリンクを使ってください。
@@ -95,7 +137,7 @@ Windows 11 と日本語表示のゲームで確かめました。ほかの環境
 
 ゲームの画像・名称などの権利は GungHo Online Entertainment, Inc. に帰属します。© GungHo Online Entertainment, Inc.
 
-このツールは同社とは関係のない個人制作です。zipにゲームの画像や音は入っていません。運営会社から求められたときは公開をやめます。
+このツールは同社とは関係のない個人制作です。zipにゲームの画像や音は入っていません。このページの画像には、紹介のためにゲームの画面が写っています。運営会社から求められたときは公開をやめます。
 
 文字の一部に RocknRoll One（The RocknRoll Project Authors、SIL Open Font License 1.1）を使っています。
 
@@ -105,13 +147,13 @@ Windows 11 と日本語表示のゲームで確かめました。ほかの環境
 
 This tool watches the game on your screen and times every run for you. It's free and unofficial.
 
-![Time screen](images/time_en.png)
+![Automatic clear times](images/top_en.png)
 
-*The numbers shown are sample data.*
+*The numbers and team shown are samples.*
 
 ### Download
 
-**[Get the latest version](../../releases/latest)** and pick `TaskBarDragonsClearTimer-1.0.0.zip` under **Assets**. The "Source code" files don't contain the tool.
+**[Get the latest version](../../releases/latest)** and pick `TaskBarDragonsClearTimer-1.1.0.zip` under **Assets**. The "Source code" files don't contain the tool.
 
 1. Unzip it and put the folder anywhere you like.
 2. Open the game, then open `TaskBarDragonsClearTimer.exe`.
@@ -136,21 +178,52 @@ This is a hobby project and the file isn't code-signed, so Windows or your antiv
 2. Run this in PowerShell and compare the result with the SHA-256 in the [release notes](../../releases/latest). Upper and lower case don't matter.
 
    ```powershell
-   Get-FileHash .\TaskBarDragonsClearTimer-1.0.0.zip
+   Get-FileHash .\TaskBarDragonsClearTimer-1.1.0.zip
    ```
 3. If you'd like to be extra sure, scan it with a service such as [VirusTotal](https://www.virustotal.com/).
 
 ### What it does
 
-- Times every run automatically and shows your best, your average, and how far off your best you were
-- Works out runs, EXP, gold, eggs and chests per hour
-- Tells apart runs with and without the Battle Speed Up DLC, and Hard from Normal
-- Puts your whole team into a single image
-- Records just the battle, one silent clip per run
-- F8 (timing) and F9 (recording) work in the game and in any other app, and you can change both keys
-- English and Japanese, dark and light
+#### Clear times
+
+Times every run automatically and shows your best, your average, and how far off your best you were. It tells apart runs with and without the Battle Speed Up DLC, and Hard from Normal. Your records are kept when you close the tool.
+
+![Time screen](images/time_en.png)
+
+#### Team image
+
+Open your monsters' details one by one in the game, and your team and gear go into a single image. Hover over a slot to read the gear's value. The sample below was made with the game in Japanese.
+
+![Sample team image](images/team.png)
+
+#### Stats
+
+Works out runs, EXP, gold, eggs and chests per hour, including runs you restart.
 
 ![Stats screen](images/stats_en.png)
+
+#### Recording and replay buffer
+
+Saves just the battle, one MP4 per run. With the replay buffer on, only the runs that beat your fastest time are kept. Choose a quality from 480p to 1440p, with the game's own sound or no sound.
+
+![Recording screen](images/record_en.png)
+
+#### Compact view and hotkeys
+
+You can switch timing, recording and the replay buffer from the compact view. F8 (timing) and F9 (recording) work in the game and in any other app.
+
+<img src="images/mini_en.png" alt="Compact view" width="440">
+
+<details>
+<summary>Show the settings screen</summary>
+
+![Settings screen](images/settings_en.png)
+
+</details>
+
+### Updating from 1.0.0
+
+Use **Choose new version** in Settings and pick the new zip. Your runs, settings and videos are kept.
 
 ### Please read before using it
 
@@ -158,10 +231,22 @@ This is a hobby project and the file isn't code-signed, so Windows or your antiv
 
 The code, the design and the text were all made with AI (Claude by Anthropic). I came up with the idea, directed the work and tested it in the game.
 
-#### What it does and doesn't touch
+#### The game and its terms of service
 
-- It does: capture the game window, check where your cursor is when reading gear stats, and save files in its own folder (or in Documents if it can't write there)
-- It doesn't: control the game, read or change the game's memory or files, or connect to the internet
+This tool only captures and measures what's on your screen.
+
+| It does | It doesn't |
+|---|---|
+| Capture the game window | Read the game's memory |
+| Check your cursor position and right-clicks (while capturing a team) | Read, change or mod the game's files |
+| Record the game's sound (when recording with sound on) | Play or control the game for you |
+| Save files in its own folder (or in Documents if it can't write there) | Read network traffic or connect to the internet |
+
+It has no features that modify the game or give you an advantage. For that reason, I don't believe it counts as a cheat or automation tool, which the game's terms prohibit.
+
+That's my own view, though. I haven't checked it with the publisher, and they haven't approved or endorsed this tool. Whether it's allowed is ultimately their call, so if you're unsure, please don't use it.
+
+To reduce misreadings, the tool includes a list of gear and monster names, gear value ranges, and the EXP and gold for each stage.
 
 #### How accurate it is
 
@@ -169,21 +254,20 @@ The code, the design and the text were all made with AI (Claude by Anthropic). I
 - Runs it isn't sure about are marked "Check" and left out of your best and average.
 - The with-DLC and without-DLC times are converted using a 1.25x speed difference.
 - The first run after you open it may be missed or marked "Check". You'll also see "Check" more often with the game at 0.75x size.
-- If you move the game window mid-battle, that run won't be recorded.
+- You can move the battle view mid-battle and it keeps timing. Runs where you moved it just before the end, or changed its size, are marked "Check".
 - It skips runs where the game isn't running at its normal speed, but it can't catch every kind of cheating.
 
 #### Limits on the stats
 
-- EXP and gold are read from the results screen, so let the results play out at least once per stage.
+- For runs you restart, EXP and gold are worked out from results already read on that stage, or from the stage's set values plus your gear bonuses. If you change gear, let the results play out once.
 - Eggs and chests can be missed if something is covering them.
 
 #### Tested on
 
 Windows 11, with the game in Japanese. On other setups or languages, it may misread stage names or gear stats.
 
-#### Rules and responsibility
+#### Responsibility and sharing
 
-- This tool isn't approved or endorsed by the game's publisher, and whether it's allowed is ultimately their call. If you're unsure, please don't use it.
 - Clips and team images contain game footage, so follow the game's terms if you share them.
 - It comes with no warranty. I'm not responsible for any damage from using it.
 - If you want to share it, please link to this page instead of re-uploading the file.
@@ -196,6 +280,6 @@ Open an [issue](../../issues) with your Windows version, the display size you us
 
 All game images and names belong to GungHo Online Entertainment, Inc. © GungHo Online Entertainment, Inc.
 
-This is a fan project with no connection to the company. The zip contains no game images or sounds. I'll take it down if the publisher asks.
+This is a fan project with no connection to the company. The zip contains no game images or sounds. The pictures on this page show the game only to introduce the tool. I'll take it down if the publisher asks.
 
 Some text uses the font RocknRoll One (The RocknRoll Project Authors, SIL Open Font License 1.1).
