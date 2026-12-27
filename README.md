@@ -10,7 +10,7 @@ An unofficial, free Windows tool that times your TASK BAR & DRAGONS clears by wa
 
 ## ダウンロード
 
-**[最新版をダウンロード](../../releases/latest)** を開き、**Assets** の `TaskBarDragonsClearTimer-1.1.0.zip` を選んでください。「Source code」のほうにツールは入っていません。
+**[最新版をダウンロード](../../releases/latest)** を開き、**Assets** の `TaskBarDragonsClearTimer-1.2.0.zip` を選んでください。「Source code」のほうにツールは入っていません。
 
 1. zipを展開して、フォルダごと好きな場所に置きます。
 2. ゲームを開いてから `TaskBarDragonsClearTimer.exe` を開きます。
@@ -37,7 +37,7 @@ Windows 10（1903以降）と Windows 11 が対象です（動作を確かめた
 2. PowerShellで次を実行し、[リリースの説明](../../releases/latest)にあるSHA-256と同じか見比べます。大文字と小文字の違いは関係ありません。
 
    ```powershell
-   Get-FileHash .\TaskBarDragonsClearTimer-1.1.0.zip
+   Get-FileHash .\TaskBarDragonsClearTimer-1.2.0.zip
    ```
 3. 気になる方は、[VirusTotal](https://www.virustotal.com/) などでも検査してください。
 
@@ -63,7 +63,7 @@ Windows 10（1903以降）と Windows 11 が対象です（動作を確かめた
 
 ### 録画とリプレイバッファ
 
-戦闘画面だけを、1戦ごとにMP4で保存します。リプレイバッファをオンにすると、最速を更新した周だけが残ります。画質は480pから1440pまで選べ、ゲームの音だけを入れるか、音なしにできます。
+戦闘画面だけを、1戦ごとにMP4で保存します。リプレイバッファをオンにすると、最速を更新した周だけが残ります。動画はXなどに上げやすい16:9です。画質は480pから1440pまで選べ、ゲームの音だけを入れるか、音なしにできます。
 
 ![録画の画面](images/record_ja.png)
 
@@ -84,12 +84,12 @@ Windows 10（1903以降）と Windows 11 が対象です（動作を確かめた
 
 すでに使っている方は、ツールの中から新しい版に入れ替えられます。記録・設定・動画・編成画像はそのまま残ります。自動では更新されません。
 
-1. [最新版](../../releases/latest)を開き、**Assets** の `TaskBarDragonsClearTimer-1.1.0.zip` をダウンロードします。展開は要りません。
+1. [最新版](../../releases/latest)を開き、**Assets** の `TaskBarDragonsClearTimer-1.2.0.zip` をダウンロードします。展開は要りません。
 2. 今使っているツールを開きます。計測中なら「計測終了」を押して止めます。
 3. 上の「設定」を開き（画像の1）、下へスクロールして「更新」の「新しい版を選ぶ」を押します（画像の2）。
 4. ダウンロードしたzipを選んで「開く」を押します。zipをツールの窓に落としても同じです。
-5. 「1.1.0に更新して、開き直します。」と出たら「OK」を押します。
-6. ツールが自動で開き直し、「1.1.0に更新しました。」と出たら完了です。今の版の番号は、「新しい版を選ぶ」の右で確かめられます。
+5. 「1.2.0に更新して、開き直します。」と出たら「OK」を押します。
+6. ツールが自動で開き直し、「1.2.0に更新しました。」と出たら完了です。今の版の番号は、「新しい版を選ぶ」の右で確かめられます。
 
 ![設定を開き、「新しい版を選ぶ」を押す](images/update_ja.png)
 
@@ -183,7 +183,7 @@ This tool watches the game on your screen and times every run for you. It's free
 
 ### Download
 
-**[Get the latest version](../../releases/latest)** and pick `TaskBarDragonsClearTimer-1.1.0.zip` under **Assets**. The "Source code" files don't contain the tool.
+**[Get the latest version](../../releases/latest)** and pick `TaskBarDragonsClearTimer-1.2.0.zip` under **Assets**. The "Source code" files don't contain the tool.
 
 1. Unzip it and put the folder anywhere you like.
 2. Open the game, then open `TaskBarDragonsClearTimer.exe`.
@@ -210,7 +210,7 @@ This is a hobby project and the file isn't code-signed, so Windows or your antiv
 2. Run this in PowerShell and compare the result with the SHA-256 in the [release notes](../../releases/latest). Upper and lower case don't matter.
 
    ```powershell
-   Get-FileHash .\TaskBarDragonsClearTimer-1.1.0.zip
+   Get-FileHash .\TaskBarDragonsClearTimer-1.2.0.zip
    ```
 3. If you'd like to be extra sure, scan it with a service such as [VirusTotal](https://www.virustotal.com/).
 
@@ -236,7 +236,7 @@ Works out runs, EXP, gold, eggs and chests per hour, including runs you restart.
 
 #### Recording and replay buffer
 
-Saves just the battle, one MP4 per run. With the replay buffer on, only the runs that beat your fastest time are kept. Choose a quality from 480p to 1440p, with the game's own sound or no sound.
+Saves just the battle, one MP4 per run. With the replay buffer on, only the runs that beat your fastest time are kept. Videos are 16:9, so they fit X and similar sites. Choose a quality from 480p to 1440p, with the game's own sound or no sound.
 
 ![Recording screen](images/record_en.png)
 
@@ -257,12 +257,12 @@ You can switch timing, recording and the replay buffer from the compact view. F8
 
 If you already have the tool, you can switch to the new version from inside it. Your runs, settings, videos and team images are kept. It doesn't update by itself.
 
-1. Open the [latest release](../../releases/latest) and download `TaskBarDragonsClearTimer-1.1.0.zip` under **Assets**. You don't need to unzip it.
+1. Open the [latest release](../../releases/latest) and download `TaskBarDragonsClearTimer-1.2.0.zip` under **Assets**. You don't need to unzip it.
 2. Open the tool you're using now. If it's timing, stop it first.
 3. Open **Settings** (1 in the picture), scroll down to **Update**, and click **Choose new version** (2).
 4. Pick the zip you downloaded and click **Open**. Dropping the zip on the tool's window works too.
-5. When you see "Update to 1.1.0 and reopen.", click **OK**.
-6. The tool reopens by itself. You're done when it says "Updated to 1.1.0." The version number is shown next to **Choose new version**.
+5. When you see "Update to 1.2.0 and reopen.", click **OK**.
+6. The tool reopens by itself. You're done when it says "Updated to 1.2.0." The version number is shown next to **Choose new version**.
 
 ![Open Settings, then click Choose new version](images/update_en.png)
 
