@@ -10,7 +10,7 @@ An unofficial, free Windows tool that times your TASK BAR & DRAGONS clears by wa
 
 ## ダウンロード
 
-**[最新版をダウンロード](../../releases/latest)** を開き、**Assets** の `TaskBarDragonsClearTimer-1.3.0.zip` を選んでください。「Source code」のほうにツールは入っていません。
+**[最新版をダウンロード](../../releases/latest)** を開き、**Assets** の `TaskBarDragonsClearTimer-1.4.3.zip` を選んでください。「Source code」のほうにツールは入っていません。
 
 1. zipを展開して、フォルダごと好きな場所に置きます。
 2. ゲームを開いてから `TaskBarDragonsClearTimer.exe` を開きます。
@@ -37,7 +37,7 @@ Windows 10（1903以降）と Windows 11 が対象です（動作を確かめた
 2. PowerShellで次を実行し、[リリースの説明](../../releases/latest)にあるSHA-256と同じか見比べます。大文字と小文字の違いは関係ありません。
 
    ```powershell
-   Get-FileHash .\TaskBarDragonsClearTimer-1.3.0.zip
+   Get-FileHash .\TaskBarDragonsClearTimer-1.4.3.zip
    ```
 3. 気になる方は、[VirusTotal](https://www.virustotal.com/) などでも検査してください。
 
@@ -77,7 +77,7 @@ Windows 10（1903以降）と Windows 11 が対象です（動作を確かめた
 編成を取り込んでから、編成の画面で保存した動画を選ぶと、編成と合わせた動画を作れます。元の動画はそのまま残ります。
 
 - **編成つきのX用動画**（下の画像の左）: 余白の所に編成と装備の値を入れた、16:9の動画です。
-- **編成画像とまとめる**（下の画像の右）: 編成画像を丸ごと下につけた、縦長の動画です。最後の場面の画像も一緒に保存します。
+- **編成画像とまとめる**（下の画像の右）: 戦闘画面の下に編成を大きく並べた、縦長の動画です。最後の場面の画像も一緒に保存します。
 
 ![編成つきの動画の見本。左が編成つきのX用動画、右が編成画像とまとめた動画](images/video_team.png)
 
@@ -98,12 +98,12 @@ Windows 10（1903以降）と Windows 11 が対象です（動作を確かめた
 
 すでに使っている方は、ツールの中から新しい版に入れ替えられます。記録・設定・動画・編成画像はそのまま残ります。自動では更新されません。
 
-1. [最新版](../../releases/latest)を開き、**Assets** の `TaskBarDragonsClearTimer-1.3.0.zip` をダウンロードします。展開は要りません。
+1. [最新版](../../releases/latest)を開き、**Assets** の `TaskBarDragonsClearTimer-1.4.3.zip` をダウンロードします。展開は要りません。
 2. 今使っているツールを開きます。計測中なら「計測終了」を押して止めます。
 3. 上の「設定」を開き（画像の1）、下へスクロールして「更新」の「新しい版を選ぶ」を押します（画像の2）。
 4. ダウンロードしたzipを選んで「開く」を押します。zipをツールの窓に落としても同じです。
-5. 「1.3.0に更新して、開き直します。」と出たら「OK」を押します。
-6. ツールが自動で開き直し、「1.3.0に更新しました。」と出たら完了です。今の版の番号は、「新しい版を選ぶ」の右で確かめられます。
+5. 「1.4.3に更新して、開き直します。」と出たら「OK」を押します。
+6. ツールが自動で開き直し、「1.4.3に更新しました。」と出たら完了です。今の版の番号は、「新しい版を選ぶ」の右で確かめられます。
 
 ![設定を開き、「新しい版を選ぶ」を押す](images/update_ja.png)
 
@@ -145,13 +145,11 @@ Windows 10（1903以降）と Windows 11 が対象です（動作を確かめた
 
 ゲームを改造したり、有利に進めたりする機能はありません。そのため、利用規約で禁止されているチートや自動化のツールには当たらないと考えています。
 
-ただし、これは制作者の見解です。運営会社に確認したものではなく、許可や承認も受けていません。使えるかどうかの最終的な判断は運営会社にあります。心配な方は使用を控えてください。
-
-読み間違いを減らすため、装備とモンスターの名前・装備の値の範囲・ステージごとのEXPとゴールドの一覧を、ツールに入れています。
+ただし、これは制作者の見解です。ツールが規約に合うかどうかは、運営会社に確認していません。使えるかどうかの最終的な判断は運営会社にあります。心配な方は使用を控えてください。
 
 ### タイムの精度
 
-- 画面のコマから決めるため、誤差は0になりません。60FPSで約±0.01〜0.03秒です。1周ごとの誤差は統計の「1周ずつの記録」に出ます。
+- 画面のコマから決めるため、誤差が残る周があります。正しいタイムが分かっている109戦を、30〜60FPS・画面の更新間隔・コマ抜けなどの条件を変えて1,308回測った検査では、1,307回を記録でき、ずれは平均0.004秒、88%が0.01秒以内、99%が0.04秒以内でした。1周ごとの誤差は統計の「1周ずつの記録」に出ます。
 - 自信のない周には「要確認」が付き、最速と平均に入りません。
 - DLCあり・なしの換算は、1.25倍で計算した値です。
 - 開いてすぐの1周目は、記録できないか「要確認」になることがあります。ゲームの表示を0.75倍にすると「要確認」が増えます。
@@ -160,8 +158,8 @@ Windows 10（1903以降）と Windows 11 が対象です（動作を確かめた
 
 ### 集計の限界
 
-- リスタートした周のEXPとゴールドは、同じステージで読んだ結果か、ステージごとの値と装備の上乗せから計算します。装備を変えたら、一度は結果を最後まで出してください。
-- 卵と宝箱は、ほかの物に隠れると数え漏らすことがあります。
+- リスタートした周のEXPとゴールドは、同じステージで読んだ結果か、ほかのステージの結果や装備から分かる上乗せから計算します。装備を変えたら、一度は結果を最後まで出してください。
+- 卵と宝箱は、戦闘画面の上に出る残り数から数えます。残り数が隠れて読めなかった周は「不明」とし、平均に入れません。
 
 ### 確認した環境
 
@@ -181,7 +179,7 @@ Windows 11 と日本語表示のゲームで確かめました。ほかの環境
 
 ゲームの画像・名称などの権利は GungHo Online Entertainment, Inc. に帰属します。© GungHo Online Entertainment, Inc.
 
-このツールは同社とは関係のない個人制作です。zipにゲームの画像や音は入っていません。このページの画像には、紹介のためにゲームの画面が写っています。運営会社から求められたときは公開をやめます。
+このツールは同社とは関係のない個人制作の非公式ツールです。このページの画像には、紹介のためにゲームの画面が写っています。運営会社から求められたときは公開をやめます。
 
 文字の一部に RocknRoll One（The RocknRoll Project Authors、SIL Open Font License 1.1）を使っています。
 
@@ -197,7 +195,7 @@ This tool watches the game on your screen and times every run for you. It's free
 
 ### Download
 
-**[Get the latest version](../../releases/latest)** and pick `TaskBarDragonsClearTimer-1.3.0.zip` under **Assets**. The "Source code" files don't contain the tool.
+**[Get the latest version](../../releases/latest)** and pick `TaskBarDragonsClearTimer-1.4.3.zip` under **Assets**. The "Source code" files don't contain the tool.
 
 1. Unzip it and put the folder anywhere you like.
 2. Open the game, then open `TaskBarDragonsClearTimer.exe`.
@@ -224,7 +222,7 @@ This is a hobby project and the file isn't code-signed, so Windows or your antiv
 2. Run this in PowerShell and compare the result with the SHA-256 in the [release notes](../../releases/latest). Upper and lower case don't matter.
 
    ```powershell
-   Get-FileHash .\TaskBarDragonsClearTimer-1.3.0.zip
+   Get-FileHash .\TaskBarDragonsClearTimer-1.4.3.zip
    ```
 3. If you'd like to be extra sure, scan it with a service such as [VirusTotal](https://www.virustotal.com/).
 
@@ -264,7 +262,7 @@ Pick the shape of the video under **Video margins** in Settings.
 Capture your team, then pick a saved video on the Team page to combine the two. The original video is kept.
 
 - **Video for X with team** (left below) puts your team and gear in the margin of a 16:9 video.
-- **Join with team image** (right below) adds the full team image under the battle in a tall video. It also saves a picture of the final moment.
+- **Join with team image** (right below) shows the team in large size under the battle in a tall video. It also saves a picture of the final moment.
 
 ![Sample videos with a team. Left: Video for X with team. Right: Join with team image](images/video_team.png)
 
@@ -285,12 +283,12 @@ You can switch timing, recording and the replay buffer from the compact view. F8
 
 If you already have the tool, you can switch to the new version from inside it. Your runs, settings, videos and team images are kept. It doesn't update by itself.
 
-1. Open the [latest release](../../releases/latest) and download `TaskBarDragonsClearTimer-1.3.0.zip` under **Assets**. You don't need to unzip it.
+1. Open the [latest release](../../releases/latest) and download `TaskBarDragonsClearTimer-1.4.3.zip` under **Assets**. You don't need to unzip it.
 2. Open the tool you're using now. If it's timing, stop it first.
 3. Open **Settings** (1 in the picture), scroll down to **Update**, and click **Choose new version** (2).
 4. Pick the zip you downloaded and click **Open**. Dropping the zip on the tool's window works too.
-5. When you see "Update to 1.3.0 and reopen.", click **OK**.
-6. The tool reopens by itself. You're done when it says "Updated to 1.3.0." The version number is shown next to **Choose new version**.
+5. When you see "Update to 1.4.3 and reopen.", click **OK**.
+6. The tool reopens by itself. You're done when it says "Updated to 1.4.3." The version number is shown next to **Choose new version**.
 
 ![Open Settings, then click Choose new version](images/update_en.png)
 
@@ -332,13 +330,11 @@ This tool only captures and measures what's on your screen.
 
 It has no features that modify the game or give you an advantage. For that reason, I don't believe it counts as a cheat or automation tool, which the game's terms prohibit.
 
-That's my own view, though. I haven't checked it with the publisher, and they haven't approved or endorsed this tool. Whether it's allowed is ultimately their call, so if you're unsure, please don't use it.
-
-To reduce misreadings, the tool includes a list of gear and monster names, gear value ranges, and the EXP and gold for each stage.
+That's my own view, though. I haven't checked with the publisher whether the tool itself fits the terms, and they haven't endorsed it. Whether it's allowed is ultimately their call, so if you're unsure, please don't use it.
 
 #### How accurate it is
 
-- Times come from video frames, so they can't be perfect. At 60 FPS, expect about ±0.01 to 0.03 seconds. The margin for each run is listed under Stats > Every run.
+- Times come from video frames, so some runs will be slightly off. I tested it with 1,308 measurements of 109 battles whose exact times were known, at 30 to 60 FPS, with different screen refresh rates and with dropped frames. It recorded 1,307 of them. Times were off by 0.004 s on average; 88% were within 0.01 s and 99% within 0.04 s. The margin for each run is listed under Stats > Every run.
 - Runs it isn't sure about are marked "Check" and left out of your best and average.
 - The with-DLC and without-DLC times are converted using a 1.25x speed difference.
 - The first run after you open it may be missed or marked "Check". You'll also see "Check" more often with the game at 0.75x size.
@@ -347,8 +343,8 @@ To reduce misreadings, the tool includes a list of gear and monster names, gear 
 
 #### Limits on the stats
 
-- For runs you restart, EXP and gold are worked out from results already read on that stage, or from the stage's set values plus your gear bonuses. If you change gear, let the results play out once.
-- Eggs and chests can be missed if something is covering them.
+- For runs you restart, EXP and gold are worked out from results already read on that stage, or from the bonus seen on other stages or in your gear. If you change gear, let the results play out once.
+- Eggs and chests are counted from the counters above the battle. If something covers them, that run's drops are "unknown" and left out of the average.
 
 #### Tested on
 
@@ -368,6 +364,6 @@ Open an [issue](../../issues) with your Windows version, the display size you us
 
 All game images and names belong to GungHo Online Entertainment, Inc. © GungHo Online Entertainment, Inc.
 
-This is a fan project with no connection to the company. The zip contains no game images or sounds. The pictures on this page show the game only to introduce the tool. I'll take it down if the publisher asks.
+This is an unofficial fan project with no connection to the company. The pictures on this page show the game only to introduce the tool. I'll take it down if the publisher asks.
 
 Some text uses the font RocknRoll One (The RocknRoll Project Authors, SIL Open Font License 1.1).
